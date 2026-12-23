@@ -23,7 +23,7 @@ I build REST APIs, event-driven systems, and data pipelines handling high-volume
 ![](https://streak-stats.demolab.com/?user=mgneropj&theme=dark&hide_border=false)
 
 #### 📫 Reach me
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rushikesh.kolhe_24uds@sanjivani.edu.in) [![LinkedIn](https://www.linkedin.com/in/rushikesh-kolhe-aa7a29342?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rushikesh.kolhe_24uds@sanjivani.edu.in) 
 
 ---
 [![](https://visitcount.itsvg.in/api?id=mgneropj&icon=0&color=0)](https://visitcount.itsvg.in)
